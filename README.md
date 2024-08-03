@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Stable Diffusion XL | Worker</h1>
+<h1>Stable Diffusion XL | Worker | BY Hassanjr</h1>
 
 [![CI | Test Worker](https://github.com/runpod-workers/worker-sdxl/actions/workflows/CI-test_worker.yml/badge.svg)](https://github.com/runpod-workers/worker-sdxl/actions/workflows/CI-test_worker.yml)
 &nbsp;
