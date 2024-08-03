@@ -32,17 +32,14 @@ def get_diffusion_pipelines():
 
     pipe = fetch_pretrained_model(DiffusionPipeline,
                                   "SG161222/RealVisXL_V4.0", **common_args)
-    vae = fetch_pretrained_model(
-        DiffusionPipeline, "madebyollin/sdxl-vae-fp16-fix", **{"torch_dtype": torch.float16}
-    )
-    print("Loaded VAE")
+   
     refiner = fetch_pretrained_model(DiffusionPipeline,
                                      "stabilityai/stable-diffusion-xl-refiner-1.0", **common_args)
     
     upscaler = fetch_pretrained_model(DiffusionPipeline,
                                      "stabilityai/stable-diffusion-x4-upscaler", **common_args)
 
-    return pipe, refiner, vae, upscaler
+    return pipe, refiner, upscaler
 
 
 if __name__ == "__main__":
